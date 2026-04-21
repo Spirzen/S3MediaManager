@@ -1,0 +1,6 @@
+@S3MediaManager_HostAddress = http://localhost:5179
+
+GET {{S3MediaManager_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
